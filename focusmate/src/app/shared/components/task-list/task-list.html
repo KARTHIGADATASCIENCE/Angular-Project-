@@ -1,0 +1,23 @@
+<div class="task-container">
+  <h2>Tasks</h2>
+
+  <div class="add-task">
+    <input
+      type="text"
+      [(ngModel)]="newTask"
+      placeholder="Add a new task..."
+    />
+    <button (click)="addTask()">Add</button>
+  </div>
+
+  <ul class="task-list">
+    <li *ngFor="let task of tasks">
+      <label>
+        <input type="checkbox" [checked]="task.isDone" (change)="toggle(task)" />
+        <span [class.done]="task.isDone">{{ task.title }}</span>
+      </label>
+
+      <button class="delete-btn" (click)="delete(task)">✖</button>
+    </li>
+  </ul>
+</div>

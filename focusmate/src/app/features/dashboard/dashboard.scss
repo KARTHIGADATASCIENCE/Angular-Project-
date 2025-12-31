@@ -1,0 +1,32 @@
+:host {
+  display: block;
+  padding: 20px;
+}
+
+.stats-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+app-weekly-chart,
+app-timer,
+app-task-list {
+  display: block;
+  margin-bottom: 20px;
+}
+.dashboard {
+  padding: 12px;
+}
+
+.stats {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.section {
+  margin-bottom: 12px;
+}
+

@@ -1,0 +1,36 @@
+.timer-container {
+  text-align: center;
+  padding: 20px;
+  background: #1e1e1e;
+  border-radius: 12px;
+  color: white;
+}
+
+.time {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.presets button,
+.controls button {
+  margin: 6px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #673ab7;
+  color: white;
+  cursor: pointer;
+}
+
+.presets button:hover,
+.controls button:hover {
+  background: #512da8;
+}
+.timer-card {
+  padding: 12px;
+}
+
+.timer-display {
+  font-size: 36px;   // reduce from large value
+}
+

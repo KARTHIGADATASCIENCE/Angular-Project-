@@ -1,0 +1,15 @@
+<div class="timer-container">
+  <h2 class="time">{{ displayTime }}</h2>
+
+  <div class="presets">
+    <button (click)="start25()">25 min</button>
+    <button (click)="startShortBreak()">5 min</button>
+    <button (click)="startLongBreak()">15 min</button>
+  </div>
+
+  <div class="controls">
+    <button *ngIf="!running" (click)="resume()">Start</button>
+    <button *ngIf="running" (click)="pause()">Pause</button>
+    <button (click)="stop()">Stop</button>
+  </div>
+</div>

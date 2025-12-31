@@ -1,0 +1,54 @@
+.task-container {
+  padding: 20px;
+  background: #1e1e1e;
+  color: white;
+  border-radius: 12px;
+}
+
+.add-task {
+  display: flex;
+  margin-bottom: 16px;
+
+  input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+  }
+
+  button {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #673ab7;
+    color: white;
+    cursor: pointer;
+  }
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #444;
+  }
+
+  .done {
+    text-decoration: line-through;
+    opacity: 0.7;
+  }
+
+  .delete-btn {
+    border: none;
+    background: transparent;
+    color: #ff4b4b;
+    cursor: pointer;
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,13 @@
+<h1>FocusMate - Productive Dashboard</h1>
+
+<div class="stats-row">
+  <app-stats-card title="Pomodoros Today" [value]="pomodorosToday"></app-stats-card>
+  <app-stats-card title="Tasks Completed" [value]="tasksCompleted"></app-stats-card>
+</div>
+
+<!-- 🔴 THIS IS REQUIRED -->
+<app-weekly-chart></app-weekly-chart>
+
+<app-timer></app-timer>
+
+<app-task-list></app-task-list>
